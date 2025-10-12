@@ -13,6 +13,7 @@ const Navbar = () => {
       <Link to="/readList">
         <li>List</li>
       </Link>
+      <Link to="/login">Login</Link>
     </>
   );
   return (
